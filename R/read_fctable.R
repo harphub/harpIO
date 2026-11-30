@@ -194,7 +194,7 @@ read_fctable <- function(
   list(
     fcst = fcst_out[c(other_cols, fcst_cols)],
     lead_unit = get_lead_units(fcst_out),
-    lead_has_zero = any(fcst_out[[fcst_lead]])
+    lead_has_zero = any(as.logical(fcst_out[[fcst_lead]]))
   )
 
 }
