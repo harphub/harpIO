@@ -172,7 +172,7 @@ read_fcparquet <- function(
   if (complete_cases) {
     fcst <- dplyr::filter(
       fcst,
-      dplyr::if_all(dplyr::matches(paste(fcst_cols, sep = "|")), ~!is.na(.x))
+      dplyr::if_all(dplyr::matches(paste(fcst_cols, collapse = "|")), ~!is.na(.x))
     )
   }
 
